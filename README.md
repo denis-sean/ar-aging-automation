@@ -1,3 +1,5 @@
+⚠️ This project has been superseded — see the expanded version in [credit-control-automation](https://github.com/denis-sean/credit-control-automation).
+
 # AR Aging Analysis Automation
 
 A Python script that automates accounts-receivable aging analysis — turning a raw,
